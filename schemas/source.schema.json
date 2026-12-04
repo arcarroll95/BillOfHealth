@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source.schema.json",
+  "title": "Source",
+  "type": "object",
+  "required": ["id", "name", "publisher", "url", "covers", "automation", "cadence", "terms", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string" },
+    "publisher": { "type": "string" },
+    "url": { "type": "string", "format": "uri" },
+    "covers": { "type": "string", "description": "What this source tells us, in one plain sentence." },
+    "buildings": { "type": "array", "items": { "type": "integer", "minimum": 1, "maximum": 9 } },
+    "automation": { "enum": ["auto", "yearly-review", "manual"] },
+    "cadence": { "type": "string" },
+    "needs_key": { "type": "string", "description": "Name of the GitHub secret holding the API key, if any." },
+    "terms": { "type": "string", "description": "License / use limits we must respect." },
+    "limits": { "type": "string", "description": "Known weaknesses, shown on the Methods page." },
+    "status": { "enum": ["live", "planned"] }
+  }
+}

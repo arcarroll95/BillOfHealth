@@ -1,0 +1,162 @@
+[
+  {
+    "id": "internal-medicine",
+    "name": "Internal Medicine",
+    "core_clerkship": true
+  },
+  {
+    "id": "pediatrics",
+    "name": "Pediatrics",
+    "core_clerkship": true
+  },
+  {
+    "id": "general-surgery",
+    "name": "General Surgery",
+    "core_clerkship": true
+  },
+  {
+    "id": "obgyn",
+    "name": "Obstetrics & Gynecology",
+    "core_clerkship": true
+  },
+  {
+    "id": "psychiatry",
+    "name": "Psychiatry",
+    "core_clerkship": true
+  },
+  {
+    "id": "family-medicine",
+    "name": "Family Medicine",
+    "core_clerkship": true
+  },
+  {
+    "id": "neurology",
+    "name": "Neurology",
+    "core_clerkship": true
+  },
+  {
+    "id": "emergency-medicine",
+    "name": "Emergency Medicine",
+    "core_clerkship": true
+  },
+  {
+    "id": "peds-heme-onc",
+    "name": "Pediatric Hematology-Oncology",
+    "core_clerkship": false,
+    "parent": "pediatrics"
+  },
+  {
+    "id": "neonatology",
+    "name": "Neonatology",
+    "core_clerkship": false,
+    "parent": "pediatrics"
+  },
+  {
+    "id": "cardiology",
+    "name": "Cardiology",
+    "core_clerkship": false,
+    "parent": "internal-medicine"
+  },
+  {
+    "id": "gastroenterology",
+    "name": "Gastroenterology",
+    "core_clerkship": false,
+    "parent": "internal-medicine"
+  },
+  {
+    "id": "nephrology",
+    "name": "Nephrology",
+    "core_clerkship": false,
+    "parent": "internal-medicine"
+  },
+  {
+    "id": "pulm-crit",
+    "name": "Pulmonary & Critical Care",
+    "core_clerkship": false,
+    "parent": "internal-medicine"
+  },
+  {
+    "id": "infectious-disease",
+    "name": "Infectious Disease",
+    "core_clerkship": false,
+    "parent": "internal-medicine"
+  },
+  {
+    "id": "rheumatology",
+    "name": "Rheumatology",
+    "core_clerkship": false,
+    "parent": "internal-medicine"
+  },
+  {
+    "id": "endocrinology",
+    "name": "Endocrinology",
+    "core_clerkship": false,
+    "parent": "internal-medicine"
+  },
+  {
+    "id": "heme-onc",
+    "name": "Hematology-Oncology",
+    "core_clerkship": false,
+    "parent": "internal-medicine"
+  },
+  {
+    "id": "anesthesiology",
+    "name": "Anesthesiology",
+    "core_clerkship": false
+  },
+  {
+    "id": "radiology",
+    "name": "Radiology",
+    "core_clerkship": false
+  },
+  {
+    "id": "dermatology",
+    "name": "Dermatology",
+    "core_clerkship": false
+  },
+  {
+    "id": "orthopedic-surgery",
+    "name": "Orthopedic Surgery",
+    "core_clerkship": false,
+    "parent": "general-surgery"
+  },
+  {
+    "id": "otolaryngology",
+    "name": "Otolaryngology (ENT)",
+    "core_clerkship": false,
+    "parent": "general-surgery"
+  },
+  {
+    "id": "urology",
+    "name": "Urology",
+    "core_clerkship": false,
+    "parent": "general-surgery"
+  },
+  {
+    "id": "ophthalmology",
+    "name": "Ophthalmology",
+    "core_clerkship": false
+  },
+  {
+    "id": "pmr",
+    "name": "Physical Medicine & Rehabilitation",
+    "core_clerkship": false
+  },
+  {
+    "id": "pathology",
+    "name": "Pathology",
+    "core_clerkship": false
+  },
+  {
+    "id": "neurosurgery",
+    "name": "Neurosurgery",
+    "core_clerkship": false,
+    "parent": "general-surgery"
+  },
+  {
+    "id": "plastic-surgery",
+    "name": "Plastic Surgery",
+    "core_clerkship": false,
+    "parent": "general-surgery"
+  }
+]

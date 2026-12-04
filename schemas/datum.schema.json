@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "datum.schema.json",
+  "title": "Datum",
+  "description": "One cited number. Every number on the site is a Datum: no bare numbers allowed.",
+  "type": "object",
+  "required": ["value", "unit", "source", "data_year", "confidence", "retrieved"],
+  "additionalProperties": false,
+  "properties": {
+    "value": { "type": ["number", "null"], "description": "null = source has no value (suppressed or missing). Never invent one." },
+    "unit": { "type": "string", "examples": ["USD", "USD/year", "percent", "count", "hours/week"] },
+    "low": { "type": "number", "description": "Lower bound when this is a range (estimated / modeled)." },
+    "high": { "type": "number", "description": "Upper bound when this is a range." },
+    "moe": { "type": "number", "description": "Margin of error published by the source (e.g. Census 90% MOE)." },
+    "source": { "type": "string", "description": "id of an entry in registry/sources.json" },
+    "data_year": { "type": ["integer", "string"], "description": "Year (or range like '2019-2023') the data describes, not when we fetched it." },
+    "confidence": { "enum": ["measured", "estimated", "modeled"] },
+    "retrieved": { "type": "string", "format": "date" },
+    "query": { "type": "string", "description": "Exact query / table / URL used, so anyone can reproduce it." },
+    "method": { "type": "string", "description": "Required when confidence = modeled: how we calculated it." },
+    "note": { "type": "string" }
+  },
+  "if": { "properties": { "confidence": { "const": "modeled" } } },
+  "then": { "required": ["method"] }
+}

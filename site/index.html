@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bill of Health</title>
+<meta name="description" content="Who pays, who earns, and who carries the cost of care.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Under construction</p>
+    <h1>Bill of Health</h1>
+    <p class="lede">In any exam room there's a patient, a parent, a med student and an attending. Behind the wall are a hospital, an insurer and a drug company. This site will show what each of them pays, earns and carries.</p>
+  </header>
+
+  <section>
+    <h2>The buildings</h2>
+    <p class="muted">Each part of the site opens only when it's complete and every number in it has a source.</p>
+    <ol class="buildings" id="buildings"></ol>
+  </section>
+
+  <section>
+    <h2>Live data check: recruiting clinical trials</h2>
+    <p class="muted">Pulled automatically from ClinicalTrials.gov. This table exists to prove the data pipeline works; it is not the final design.</p>
+    <div class="table-wrap"><table id="trials"><thead><tr><th>Condition</th><th>Worldwide</th><th>U.S.</th><th>Texas</th><th>Open to children</th></tr></thead><tbody></tbody></table></div>
+    <p class="muted small" id="trials-meta"></p>
+  </section>
+
+  <section>
+    <h2>Sources</h2>
+    <ul class="sources" id="sources"></ul>
+  </section>
+
+  <footer class="muted small">
+    <p>No patient information is collected or shown, ever. Numbers are estimates from public data, not financial or medical advice.</p>
+    <p><a href="https://github.com/arcarroll95/BillOfHealth">Source code and plan on GitHub</a></p>
+  </footer>
+</main>
+<script src="app.js" type="module"></script>
+</body>
+</html>

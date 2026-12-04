@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "specialty.schema.json",
+  "title": "Specialty",
+  "type": "object",
+  "required": ["id", "name", "core_clerkship"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string" },
+    "core_clerkship": { "type": "boolean" },
+    "parent": { "type": "string", "description": "id of the parent specialty for subspecialties." }
+  }
+}

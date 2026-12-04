@@ -1,0 +1,306 @@
+[
+  {
+    "id": "clinicaltrials-gov",
+    "name": "ClinicalTrials.gov API v2",
+    "publisher": "U.S. National Library of Medicine",
+    "url": "https://clinicaltrials.gov/data-api/api",
+    "covers": "Clinical trials that are recruiting for each condition, nationally, in Texas, and for children.",
+    "buildings": [
+      3
+    ],
+    "automation": "auto",
+    "cadence": "monthly",
+    "terms": "Public domain (U.S. government work).",
+    "limits": "Text search on condition names: counts are approximate and include trials that list the condition among several.",
+    "status": "live"
+  },
+  {
+    "id": "census-acs5",
+    "name": "American Community Survey 5-year estimates",
+    "publisher": "U.S. Census Bureau",
+    "url": "https://www.census.gov/data/developers/data-sets/acs-5year.html",
+    "covers": "Income, poverty and insurance coverage by county and by race/ethnicity.",
+    "buildings": [
+      4,
+      3
+    ],
+    "automation": "auto",
+    "cadence": "yearly (December)",
+    "needs_key": "CENSUS_API_KEY",
+    "terms": "Public domain. Requires a free API key.",
+    "limits": "Survey estimates with margins of error; small groups in small counties can be unreliable, so we show the MOE.",
+    "status": "planned"
+  },
+  {
+    "id": "cms-pfs",
+    "name": "Medicare Physician Fee Schedule",
+    "publisher": "CMS",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/physician",
+    "covers": "What Medicare pays doctors for each procedure code.",
+    "buildings": [
+      3,
+      2
+    ],
+    "automation": "auto",
+    "cadence": "yearly",
+    "terms": "Public domain; CPT descriptors are AMA-copyrighted, so we show codes, not descriptions.",
+    "status": "planned",
+    "limits": "Medicare rates, not what private insurers pay."
+  },
+  {
+    "id": "medicaid-nadac",
+    "name": "NADAC drug acquisition costs",
+    "publisher": "CMS / data.medicaid.gov",
+    "url": "https://data.medicaid.gov/",
+    "covers": "What pharmacies pay for drugs, per unit.",
+    "buildings": [
+      3,
+      5
+    ],
+    "automation": "auto",
+    "cadence": "weekly",
+    "terms": "Public domain.",
+    "status": "planned",
+    "limits": "Retail pharmacy drugs only; not hospital-administered or specialty drugs."
+  },
+  {
+    "id": "medicare-partd-spending",
+    "name": "Medicare Part D spending by drug",
+    "publisher": "CMS",
+    "url": "https://data.cms.gov/",
+    "covers": "Medicare spending, users and cost per user for each drug.",
+    "buildings": [
+      3,
+      5
+    ],
+    "automation": "auto",
+    "cadence": "yearly",
+    "terms": "Public domain.",
+    "status": "planned",
+    "limits": "Medicare only; after-rebate prices are not public."
+  },
+  {
+    "id": "meps",
+    "name": "Medical Expenditure Panel Survey",
+    "publisher": "AHRQ",
+    "url": "https://meps.ahrq.gov/",
+    "covers": "Total and out-of-pocket spending by condition, insurance type and race.",
+    "buildings": [
+      3
+    ],
+    "automation": "auto",
+    "cadence": "yearly",
+    "terms": "Public use files; follow AHRQ data-use rules.",
+    "status": "planned",
+    "limits": "Small samples for rare conditions such as sickle cell: often pooled across years or unavailable."
+  },
+  {
+    "id": "hcupnet",
+    "name": "HCUPnet (incl. Kids' Inpatient Database)",
+    "publisher": "AHRQ",
+    "url": "https://hcupnet.ahrq.gov/",
+    "covers": "Hospital stays, costs and length of stay by diagnosis, including for children.",
+    "buildings": [
+      3
+    ],
+    "automation": "yearly-review",
+    "cadence": "yearly",
+    "terms": "Data use agreement: never show counts below 11.",
+    "status": "planned",
+    "limits": "Inpatient only; costs are estimated from charges."
+  },
+  {
+    "id": "cdc-svi",
+    "name": "Social Vulnerability Index",
+    "publisher": "CDC/ATSDR",
+    "url": "https://svi.cdc.gov/",
+    "covers": "How vulnerable each county is (poverty, housing, transportation, language).",
+    "buildings": [
+      4
+    ],
+    "automation": "auto",
+    "cadence": "every 2 years",
+    "terms": "Public domain.",
+    "status": "planned",
+    "limits": "A relative ranking, not an absolute measure."
+  },
+  {
+    "id": "bls-oews",
+    "name": "Occupational Employment and Wage Statistics",
+    "publisher": "U.S. Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/oes/",
+    "covers": "Physician wages by state (used for state-to-state variation).",
+    "buildings": [
+      2
+    ],
+    "automation": "auto",
+    "cadence": "yearly",
+    "terms": "Public domain.",
+    "status": "planned",
+    "limits": "Top-codes high earners (~$239K), so it can't give the headline pay for most specialties."
+  },
+  {
+    "id": "bea-rpp",
+    "name": "Regional Price Parities",
+    "publisher": "U.S. Bureau of Economic Analysis",
+    "url": "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area",
+    "covers": "Cost of living by state, to adjust pay.",
+    "buildings": [
+      2
+    ],
+    "automation": "auto",
+    "cadence": "yearly",
+    "terms": "Public domain.",
+    "status": "planned"
+  },
+  {
+    "id": "physician-comp-reports",
+    "name": "Medscape & Doximity physician compensation reports",
+    "publisher": "Medscape; Doximity",
+    "url": "https://www.medscape.com/sites/public/physician-comp",
+    "covers": "Average pay by specialty, gender pay gap, hours, satisfaction.",
+    "buildings": [
+      2,
+      1
+    ],
+    "automation": "yearly-review",
+    "cadence": "yearly",
+    "terms": "Cite facts with attribution; don't copy whole tables.",
+    "status": "planned",
+    "limits": "Self-reported surveys; not every specialty is covered."
+  },
+  {
+    "id": "medscape-burnout",
+    "name": "Medscape physician burnout & lifestyle reports",
+    "publisher": "Medscape",
+    "url": "https://www.medscape.com/",
+    "covers": "Burnout, happiness, and 'would choose again' by specialty.",
+    "buildings": [
+      2
+    ],
+    "automation": "yearly-review",
+    "cadence": "yearly",
+    "terms": "Cite facts with attribution.",
+    "status": "planned",
+    "limits": "Self-reported survey."
+  },
+  {
+    "id": "aamc-tuition",
+    "name": "AAMC Tuition and Student Fees",
+    "publisher": "AAMC",
+    "url": "https://www.aamc.org/data-reports/reporting-tools/report/tuition-and-student-fees-reports",
+    "covers": "Medical school tuition and fees by school type.",
+    "buildings": [
+      1
+    ],
+    "automation": "yearly-review",
+    "cadence": "yearly",
+    "terms": "Cite with attribution.",
+    "status": "planned",
+    "limits": "Users can override with their own cost."
+  },
+  {
+    "id": "federal-loan-rates",
+    "name": "Federal student loan interest rates",
+    "publisher": "U.S. Department of Education",
+    "url": "https://studentaid.gov/understand-aid/types/loans/interest-rates",
+    "covers": "Graduate loan interest rates, for interest built up during school.",
+    "buildings": [
+      1
+    ],
+    "automation": "yearly-review",
+    "cadence": "yearly (July)",
+    "terms": "Public domain.",
+    "status": "planned"
+  },
+  {
+    "id": "sec-edgar",
+    "name": "SEC EDGAR financial data",
+    "publisher": "U.S. Securities and Exchange Commission",
+    "url": "https://www.sec.gov/edgar/sec-api-documentation",
+    "covers": "Revenue and profit for public insurers and drug companies.",
+    "buildings": [
+      5
+    ],
+    "automation": "auto",
+    "cadence": "quarterly",
+    "terms": "Public domain; SEC asks automated clients to identify themselves and to limit request rates.",
+    "status": "planned",
+    "limits": "Company-wide totals, not per patient."
+  },
+  {
+    "id": "cms-mlr",
+    "name": "Medical Loss Ratio public use files",
+    "publisher": "CMS",
+    "url": "https://www.cms.gov/marketplace/resources/data/medical-loss-ratio-data-systems-resources",
+    "covers": "Share of premiums insurers spend on care vs. overhead and profit.",
+    "buildings": [
+      5
+    ],
+    "automation": "auto",
+    "cadence": "yearly",
+    "terms": "Public domain.",
+    "status": "planned",
+    "limits": "Medicaid managed care plans report separately, state by state."
+  },
+  {
+    "id": "cms-hcris",
+    "name": "Hospital Cost Reports (HCRIS)",
+    "publisher": "CMS",
+    "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/cost-reports",
+    "covers": "Hospital finances, uncompensated care, Medicaid shortfall.",
+    "buildings": [
+      5,
+      4
+    ],
+    "automation": "auto",
+    "cadence": "quarterly",
+    "terms": "Public domain.",
+    "status": "planned",
+    "limits": "Complex accounting; we use a small set of well-known fields."
+  },
+  {
+    "id": "propublica-990",
+    "name": "Nonprofit Explorer (IRS Form 990)",
+    "publisher": "ProPublica",
+    "url": "https://projects.propublica.org/nonprofits/api",
+    "covers": "Nonprofit hospital finances and executive pay (shown by job title only).",
+    "buildings": [
+      5
+    ],
+    "automation": "auto",
+    "cadence": "yearly",
+    "terms": "Free API; attribute ProPublica.",
+    "status": "planned",
+    "limits": "Filings lag 1–2 years; state hospitals (e.g. UTMB) don't file 990s."
+  },
+  {
+    "id": "tx-medicaid-fees",
+    "name": "Texas Medicaid fee schedules",
+    "publisher": "TMHP",
+    "url": "https://www.tmhp.com/",
+    "covers": "What Texas Medicaid pays per procedure.",
+    "buildings": [
+      3
+    ],
+    "automation": "yearly-review",
+    "cadence": "quarterly",
+    "terms": "Public.",
+    "status": "planned",
+    "limits": "Texas first; other states are added over time."
+  },
+  {
+    "id": "urban-debt",
+    "name": "Debt in America",
+    "publisher": "Urban Institute",
+    "url": "https://apps.urban.org/features/debt-interactive-map/",
+    "covers": "Medical debt in collections by county.",
+    "buildings": [
+      4
+    ],
+    "automation": "yearly-review",
+    "cadence": "yearly",
+    "terms": "Cite with attribution.",
+    "status": "planned"
+  }
+]

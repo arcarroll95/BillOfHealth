@@ -1,0 +1,18 @@
+[
+  {
+    "fips": "0",
+    "name": "United States",
+    "level": "nation"
+  },
+  {
+    "fips": "48",
+    "name": "Texas",
+    "level": "state"
+  },
+  {
+    "fips": "48167",
+    "name": "Galveston County, TX",
+    "level": "county",
+    "featured": true
+  }
+]

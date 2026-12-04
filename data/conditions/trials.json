@@ -1,0 +1,880 @@
+{
+  "generated": "2026-12-04",
+  "source": "clinicaltrials-gov",
+  "items": {
+    "sickle-cell-disease": {
+      "recruiting_worldwide": {
+        "value": 168,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"sickle cell disease\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 115,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"sickle cell disease\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 18,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"sickle cell disease\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 121,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"sickle cell disease\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "all": {
+      "recruiting_worldwide": {
+        "value": 464,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"acute lymphoblastic leukemia\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 196,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"acute lymphoblastic leukemia\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 58,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"acute lymphoblastic leukemia\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 301,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"acute lymphoblastic leukemia\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "aml": {
+      "recruiting_worldwide": {
+        "value": 602,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"acute myeloid leukemia\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 303,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"acute myeloid leukemia\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 112,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"acute myeloid leukemia\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 154,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"acute myeloid leukemia\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "hodgkin-lymphoma": {
+      "recruiting_worldwide": {
+        "value": 66,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"Hodgkin lymphoma NOT non-Hodgkin\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 27,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"Hodgkin lymphoma NOT non-Hodgkin\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 7,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"Hodgkin lymphoma NOT non-Hodgkin\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 18,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"Hodgkin lymphoma NOT non-Hodgkin\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "non-hodgkin-lymphoma": {
+      "recruiting_worldwide": {
+        "value": 950,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"non-Hodgkin lymphoma\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 434,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"non-Hodgkin lymphoma\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 143,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"non-Hodgkin lymphoma\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 180,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"non-Hodgkin lymphoma\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "neuroblastoma": {
+      "recruiting_worldwide": {
+        "value": 110,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"neuroblastoma\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 61,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"neuroblastoma\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 20,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"neuroblastoma\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 99,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"neuroblastoma\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "wilms-tumor": {
+      "recruiting_worldwide": {
+        "value": 30,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"Wilms tumor\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 24,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"Wilms tumor\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 8,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"Wilms tumor\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 27,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"Wilms tumor\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "pediatric-brain-tumors": {
+      "recruiting_worldwide": {
+        "value": 72,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"pediatric brain tumor\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 41,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"pediatric brain tumor\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 7,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"pediatric brain tumor\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 70,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"pediatric brain tumor\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "itp": {
+      "recruiting_worldwide": {
+        "value": 111,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"immune thrombocytopenia\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 25,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"immune thrombocytopenia\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 5,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"immune thrombocytopenia\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 35,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"immune thrombocytopenia\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "hemophilia": {
+      "recruiting_worldwide": {
+        "value": 93,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"hemophilia\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 37,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"hemophilia\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 12,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"hemophilia\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 55,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"hemophilia\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "von-willebrand-disease": {
+      "recruiting_worldwide": {
+        "value": 31,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"von Willebrand disease\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 15,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"von Willebrand disease\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 5,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"von Willebrand disease\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 17,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"von Willebrand disease\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "iron-deficiency-anemia": {
+      "recruiting_worldwide": {
+        "value": 83,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"iron deficiency anemia\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 25,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"iron deficiency anemia\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 5,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"iron deficiency anemia\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 25,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"iron deficiency anemia\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "febrile-neutropenia": {
+      "recruiting_worldwide": {
+        "value": 15,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"febrile neutropenia\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 1,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"febrile neutropenia\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 0,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"febrile neutropenia\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 4,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"febrile neutropenia\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "type-2-diabetes": {
+      "recruiting_worldwide": {
+        "value": 882,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"type 2 diabetes\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 317,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"type 2 diabetes\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 91,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"type 2 diabetes\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 68,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"type 2 diabetes\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "heart-failure": {
+      "recruiting_worldwide": {
+        "value": 1011,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"heart failure\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 325,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"heart failure\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 91,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"heart failure\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 84,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"heart failure\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "copd": {
+      "recruiting_worldwide": {
+        "value": 455,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"COPD\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 106,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"COPD\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 28,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"COPD\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 28,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"COPD\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "asthma": {
+      "recruiting_worldwide": {
+        "value": 380,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"asthma\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 128,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"asthma\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 29,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"asthma\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 153,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"asthma\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "preterm-birth": {
+      "recruiting_worldwide": {
+        "value": 382,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"preterm birth\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 121,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"preterm birth\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 27,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"preterm birth\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 297,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"preterm birth\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "opioid-use-disorder": {
+      "recruiting_worldwide": {
+        "value": 234,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"opioid use disorder\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 209,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"opioid use disorder\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 9,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"opioid use disorder\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 15,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"opioid use disorder\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "schizophrenia": {
+      "recruiting_worldwide": {
+        "value": 381,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"schizophrenia\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 151,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"schizophrenia\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 43,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"schizophrenia\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 62,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"schizophrenia\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "ischemic-stroke": {
+      "recruiting_worldwide": {
+        "value": 696,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"ischemic stroke\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 140,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"ischemic stroke\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 33,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"ischemic stroke\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 51,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"ischemic stroke\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "breast-cancer": {
+      "recruiting_worldwide": {
+        "value": 2447,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"breast cancer\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 918,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"breast cancer\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 280,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"breast cancer\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 111,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"breast cancer\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    },
+    "esrd": {
+      "recruiting_worldwide": {
+        "value": 169,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"end stage renal disease\", status=RECRUITING"
+      },
+      "recruiting_us": {
+        "value": 51,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"end stage renal disease\", status=RECRUITING, query.locn=United States"
+      },
+      "recruiting_texas": {
+        "value": 13,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"end stage renal disease\", status=RECRUITING, query.locn=Texas"
+      },
+      "recruiting_children": {
+        "value": 16,
+        "unit": "count",
+        "source": "clinicaltrials-gov",
+        "data_year": "2026",
+        "confidence": "measured",
+        "retrieved": "2026-12-04",
+        "query": "condition=\"end stage renal disease\", status=RECRUITING, filter.advanced=AREA[StdAge]CHILD"
+      }
+    }
+  }
+}

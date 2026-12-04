@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "place.schema.json",
+  "title": "Place",
+  "type": "object",
+  "required": ["fips", "name", "level"],
+  "additionalProperties": false,
+  "properties": {
+    "fips": { "type": "string", "pattern": "^([0-9]{1}|[0-9]{2}|[0-9]{5})$", "description": "'0' = United States, 2 digits = state, 5 digits = county." },
+    "name": { "type": "string" },
+    "level": { "enum": ["nation", "state", "county"] },
+    "featured": { "type": "boolean" }
+  }
+}

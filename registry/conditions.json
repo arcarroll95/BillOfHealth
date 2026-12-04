@@ -1,0 +1,469 @@
+[
+  {
+    "id": "sickle-cell-disease",
+    "name": "Sickle cell disease",
+    "tier": "A",
+    "icd10": [
+      "D57"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "heme-onc",
+      "pediatrics",
+      "emergency-medicine"
+    ],
+    "trial_search": "sickle cell disease",
+    "population": "all",
+    "aka": [
+      "SCD",
+      "sickle cell anemia"
+    ],
+    "drugs": [
+      "hydroxyurea",
+      "L-glutamine",
+      "crizanlizumab",
+      "exagamglogene autotemcel",
+      "lovotibeglogene autotemcel"
+    ]
+  },
+  {
+    "id": "all",
+    "name": "Acute lymphoblastic leukemia",
+    "tier": "A",
+    "icd10": [
+      "C91.0"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "heme-onc"
+    ],
+    "trial_search": "acute lymphoblastic leukemia",
+    "population": "all",
+    "aka": [
+      "ALL"
+    ],
+    "drugs": [
+      "vincristine",
+      "pegaspargase",
+      "methotrexate",
+      "mercaptopurine",
+      "blinatumomab",
+      "tisagenlecleucel"
+    ]
+  },
+  {
+    "id": "aml",
+    "name": "Acute myeloid leukemia",
+    "tier": "B",
+    "icd10": [
+      "C92.0"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "heme-onc"
+    ],
+    "trial_search": "acute myeloid leukemia",
+    "population": "all",
+    "aka": [
+      "AML"
+    ],
+    "drugs": [
+      "cytarabine",
+      "daunorubicin"
+    ]
+  },
+  {
+    "id": "hodgkin-lymphoma",
+    "name": "Hodgkin lymphoma",
+    "tier": "B",
+    "icd10": [
+      "C81"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "heme-onc"
+    ],
+    "trial_search": "Hodgkin lymphoma NOT non-Hodgkin",
+    "population": "all",
+    "drugs": [
+      "brentuximab vedotin"
+    ],
+    "icd10_note": "Trial search excludes trials that mention non-Hodgkin lymphoma (a plain search for 'Hodgkin' matches 'non-Hodgkin'); this undercounts trials enrolling both."
+  },
+  {
+    "id": "non-hodgkin-lymphoma",
+    "name": "Non-Hodgkin lymphoma",
+    "tier": "B",
+    "icd10": [
+      "C82-C85"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "heme-onc"
+    ],
+    "trial_search": "non-Hodgkin lymphoma",
+    "population": "all",
+    "drugs": [
+      "rituximab"
+    ]
+  },
+  {
+    "id": "neuroblastoma",
+    "name": "Neuroblastoma",
+    "tier": "B",
+    "icd10": [
+      "C74.9"
+    ],
+    "specialties": [
+      "peds-heme-onc"
+    ],
+    "trial_search": "neuroblastoma",
+    "population": "pediatric",
+    "drugs": [
+      "dinutuximab"
+    ],
+    "icd10_note": "ICD-10 codes neuroblastoma by tumor site, not tumor type; C74.9 (adrenal) is the most common site but undercounts. Prefer sources that use ICD-O morphology 9500/3."
+  },
+  {
+    "id": "wilms-tumor",
+    "name": "Wilms tumor",
+    "tier": "B",
+    "icd10": [
+      "C64"
+    ],
+    "specialties": [
+      "peds-heme-onc"
+    ],
+    "trial_search": "Wilms tumor",
+    "population": "pediatric",
+    "aka": [
+      "nephroblastoma"
+    ],
+    "icd10_note": "C64 is all kidney cancer; in children it is mostly Wilms. Adult kidney cancer must be excluded by age."
+  },
+  {
+    "id": "pediatric-brain-tumors",
+    "name": "Pediatric brain tumors",
+    "tier": "B",
+    "icd10": [
+      "C71"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "neurosurgery"
+    ],
+    "trial_search": "pediatric brain tumor",
+    "population": "pediatric"
+  },
+  {
+    "id": "itp",
+    "name": "Immune thrombocytopenia",
+    "tier": "B",
+    "icd10": [
+      "D69.3"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "heme-onc"
+    ],
+    "trial_search": "immune thrombocytopenia",
+    "population": "all",
+    "aka": [
+      "ITP"
+    ],
+    "drugs": [
+      "IVIG",
+      "romiplostim",
+      "eltrombopag"
+    ]
+  },
+  {
+    "id": "hemophilia",
+    "name": "Hemophilia A and B",
+    "tier": "B",
+    "icd10": [
+      "D66",
+      "D67"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "heme-onc"
+    ],
+    "trial_search": "hemophilia",
+    "population": "all",
+    "drugs": [
+      "emicizumab",
+      "factor VIII",
+      "factor IX"
+    ]
+  },
+  {
+    "id": "von-willebrand-disease",
+    "name": "Von Willebrand disease",
+    "tier": "B",
+    "icd10": [
+      "D68.0"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "heme-onc"
+    ],
+    "trial_search": "von Willebrand disease",
+    "population": "all",
+    "aka": [
+      "vWD"
+    ],
+    "drugs": [
+      "desmopressin"
+    ]
+  },
+  {
+    "id": "iron-deficiency-anemia",
+    "name": "Iron deficiency anemia",
+    "tier": "B",
+    "icd10": [
+      "D50"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "pediatrics",
+      "internal-medicine",
+      "family-medicine"
+    ],
+    "trial_search": "iron deficiency anemia",
+    "population": "all",
+    "drugs": [
+      "ferrous sulfate",
+      "iron sucrose"
+    ]
+  },
+  {
+    "id": "febrile-neutropenia",
+    "name": "Febrile neutropenia",
+    "tier": "B",
+    "icd10": [
+      "D70"
+    ],
+    "specialties": [
+      "peds-heme-onc",
+      "heme-onc"
+    ],
+    "trial_search": "febrile neutropenia",
+    "population": "all",
+    "drugs": [
+      "cefepime"
+    ],
+    "icd10_note": "Coded as D70.x (neutropenia) plus R50.81 (fever); counts from D70 alone include afebrile neutropenia."
+  },
+  {
+    "id": "type-2-diabetes",
+    "name": "Type 2 diabetes",
+    "tier": "A",
+    "icd10": [
+      "E11"
+    ],
+    "specialties": [
+      "internal-medicine",
+      "family-medicine",
+      "endocrinology"
+    ],
+    "trial_search": "type 2 diabetes",
+    "population": "adult",
+    "drugs": [
+      "metformin",
+      "insulin glargine",
+      "semaglutide",
+      "empagliflozin"
+    ]
+  },
+  {
+    "id": "heart-failure",
+    "name": "Heart failure",
+    "tier": "A",
+    "icd10": [
+      "I50"
+    ],
+    "specialties": [
+      "internal-medicine",
+      "cardiology"
+    ],
+    "trial_search": "heart failure",
+    "population": "adult",
+    "drugs": [
+      "sacubitril/valsartan",
+      "empagliflozin",
+      "metoprolol succinate",
+      "furosemide"
+    ]
+  },
+  {
+    "id": "copd",
+    "name": "COPD",
+    "tier": "A",
+    "icd10": [
+      "J44"
+    ],
+    "specialties": [
+      "internal-medicine",
+      "pulm-crit",
+      "family-medicine"
+    ],
+    "trial_search": "COPD",
+    "population": "adult",
+    "aka": [
+      "chronic obstructive pulmonary disease"
+    ],
+    "drugs": [
+      "tiotropium",
+      "budesonide/formoterol"
+    ]
+  },
+  {
+    "id": "asthma",
+    "name": "Asthma",
+    "tier": "A",
+    "icd10": [
+      "J45"
+    ],
+    "specialties": [
+      "pediatrics",
+      "family-medicine",
+      "pulm-crit",
+      "emergency-medicine"
+    ],
+    "trial_search": "asthma",
+    "population": "all",
+    "drugs": [
+      "albuterol",
+      "fluticasone",
+      "budesonide/formoterol",
+      "dupilumab"
+    ]
+  },
+  {
+    "id": "preterm-birth",
+    "name": "Preterm birth / NICU",
+    "tier": "A",
+    "icd10": [
+      "P07.2",
+      "P07.3"
+    ],
+    "specialties": [
+      "obgyn",
+      "neonatology",
+      "pediatrics"
+    ],
+    "trial_search": "preterm birth",
+    "population": "pediatric",
+    "drugs": [
+      "surfactant",
+      "caffeine citrate"
+    ],
+    "icd10_note": "P07.2/P07.3 code the newborn's prematurity; maternal preterm labor is O60."
+  },
+  {
+    "id": "opioid-use-disorder",
+    "name": "Opioid use disorder",
+    "tier": "A",
+    "icd10": [
+      "F11"
+    ],
+    "specialties": [
+      "psychiatry",
+      "family-medicine",
+      "emergency-medicine"
+    ],
+    "trial_search": "opioid use disorder",
+    "population": "adult",
+    "aka": [
+      "OUD"
+    ],
+    "drugs": [
+      "buprenorphine",
+      "methadone",
+      "naltrexone",
+      "naloxone"
+    ]
+  },
+  {
+    "id": "schizophrenia",
+    "name": "Schizophrenia",
+    "tier": "A",
+    "icd10": [
+      "F20"
+    ],
+    "specialties": [
+      "psychiatry"
+    ],
+    "trial_search": "schizophrenia",
+    "population": "adult",
+    "drugs": [
+      "clozapine",
+      "paliperidone palmitate",
+      "risperidone"
+    ]
+  },
+  {
+    "id": "ischemic-stroke",
+    "name": "Ischemic stroke",
+    "tier": "A",
+    "icd10": [
+      "I63"
+    ],
+    "specialties": [
+      "neurology",
+      "emergency-medicine"
+    ],
+    "trial_search": "ischemic stroke",
+    "population": "adult",
+    "drugs": [
+      "alteplase",
+      "tenecteplase",
+      "aspirin",
+      "clopidogrel"
+    ]
+  },
+  {
+    "id": "breast-cancer",
+    "name": "Breast cancer",
+    "tier": "A",
+    "icd10": [
+      "C50"
+    ],
+    "specialties": [
+      "heme-onc",
+      "general-surgery",
+      "obgyn"
+    ],
+    "trial_search": "breast cancer",
+    "population": "adult",
+    "drugs": [
+      "tamoxifen",
+      "letrozole",
+      "trastuzumab",
+      "pembrolizumab"
+    ]
+  },
+  {
+    "id": "esrd",
+    "name": "End-stage kidney disease / dialysis",
+    "tier": "A",
+    "icd10": [
+      "N18.6"
+    ],
+    "specialties": [
+      "nephrology",
+      "internal-medicine"
+    ],
+    "trial_search": "end stage renal disease",
+    "population": "adult",
+    "aka": [
+      "ESRD",
+      "ESKD"
+    ],
+    "drugs": [
+      "epoetin alfa",
+      "sevelamer"
+    ]
+  }
+]
